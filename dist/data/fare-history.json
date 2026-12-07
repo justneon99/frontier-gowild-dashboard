@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23T18:41:35Z",
+  "updatedAt": "2026-12-07T17:57:27Z",
   "observations": [
     {
       "route": "SJC→LAS",
@@ -426,12 +426,12 @@
     }
   ],
   "weeklyRefresh": {
-    "observedAt": "2026-11-23T10:41:35-08:00",
-    "windowStart": "2026-11-23",
-    "windowEnd": "2027-02-20",
-    "airportTimeZone": "America/Los_Angeles",
+    "observedAt": "2026-12-07T10:57:27-07:00",
+    "windowStart": "2026-12-07",
+    "windowEnd": "2027-03-06",
+    "airportTimeZone": "America/Denver",
     "quotedDirections": 0,
-    "reviewedDirections": 89,
+    "reviewedDirections": 88,
     "directions": [
       {
         "route": "SJC→LAS",
@@ -504,18 +504,6 @@
         "status": "itinerary_unverified",
         "note": "Official origin deal page reviewed, but a matching nonstop fare itinerary and final total could not be verified; no current fare is published.",
         "source": "https://flights.flyfrontier.com/en/flights-from-san-diego"
-      },
-      {
-        "route": "SFO→SLC",
-        "status": "itinerary_unverified",
-        "note": "Official origin deal page reviewed, but a matching nonstop fare itinerary and final total could not be verified; no current fare is published.",
-        "source": "https://flights.flyfrontier.com/en/flights-from-san-francisco"
-      },
-      {
-        "route": "SLC→SFO",
-        "status": "itinerary_unverified",
-        "note": "Official origin deal page reviewed, but a matching nonstop fare itinerary and final total could not be verified; no current fare is published.",
-        "source": "https://flights.flyfrontier.com/en/flights-from-salt-lake-city"
       },
       {
         "route": "SLC→DEN",
@@ -741,8 +729,9 @@
       },
       {
         "route": "SAP→MCO",
-        "status": "not_checked",
-        "note": "Official origin deal page unavailable in this limited pass; direction not verified."
+        "status": "itinerary_unverified",
+        "note": "Official origin deal page reviewed, but a matching nonstop fare itinerary and final total could not be verified; no current fare is published.",
+        "source": "https://flights.flyfrontier.com/en/flights-from-san-pedro-sula"
       },
       {
         "route": "CLT→LGA",
@@ -974,8 +963,8 @@
       }
     ],
     "note": {
-      "zh": "2026-11-23 检查 18 个出发机场的 Frontier 官方公开低价页；SAP 出发页跳转到首页，未核实。公开报价未确认直飞行程和含税总价，故本轮没有新增已核实的低于 $100 报价。历史报价保留原观察时间；未核实不代表无航班或无低价，公开报价也不是 GoWild 库存。",
-      "en": "On Nov 23, 2026, Frontier public deal pages for 18 origin airports were reviewed; the SAP origin page redirected to the homepage and was not verified. Advertised fares did not establish a nonstop itinerary and final tax-inclusive total, so no new verified under-$100 quote was added. Historical prices retain their original timestamps. Unverified does not mean no flight or cheap fare; public quotes are not GoWild inventory."
+      "zh": "2026-12-07 检查 19 个出发机场的 Frontier 官方公开低价页。公开报价未确认直飞行程和含税总价，故本轮没有新增已核实的低于 $100 报价。SFO↔SLC 的 Frontier 直飞已于 11 月结束，移出当前直飞名单。历史报价保留原观察时间；未核实不代表无航班或无低价，公开报价也不是 GoWild 库存。",
+      "en": "On Dec 7, 2026, Frontier public deal pages for 19 origin airports were reviewed. Advertised fares did not establish a nonstop itinerary and final tax-inclusive total, so no new verified under-$100 quote was added. Frontier SFO–SLC nonstops ended in November and were removed from current coverage. Historical prices retain their original timestamps. Unverified does not mean no flight or cheap fare; public quotes are not GoWild inventory."
     }
   }
 }

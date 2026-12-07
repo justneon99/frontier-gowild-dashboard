@@ -21,7 +21,7 @@ test('international travel opens a ten-day booking check in the origin time zone
 test('new nonstop coverage distinguishes seasonal dates from unknown weekdays',()=>{
   const routes=routesData.routes;
   assert.equal(recommend({origin:'MCO',destination:'CUN',from:'2026-10-01',to:'2026-12-20'},routes,[],now).status,'season_not_yet_in_window');
-  assert.equal(recommend({origin:'MCO',destination:'LGA',from:'2026-12-01',to:'2026-12-15'},routes,[],now).status,'schedule_unverified');
+  assert.equal(recommend({origin:'MCO',destination:'LGA',from:'2026-12-14',to:'2026-12-20'},routes,[],now).status,'ok');
   assert.equal(recommend({origin:'MCO',destination:'SJO',from:'2026-10-24',to:'2026-10-24'},routes,[],now).status,'season_not_yet_in_window');
   assert.equal(recommend({origin:'MCO',destination:'SJO',from:'2026-12-18',to:'2026-12-24'},routes,[],now).status,'schedule_unverified');
   assert.equal(recommend({origin:'SAN',destination:'SAP',from:'2026-10-24',to:'2026-10-24'},routes,[],now).status,'no_verified_nonstop');
@@ -106,8 +106,8 @@ test('airport opportunities use nonstop routes and fresh fares in the correct di
 
 test('ATL and TPA expansion keeps direct coverage, season dates, and Eastern reminders',()=>{
   const routes=routesData.routes;
-  assert.equal(routes.length,45);
-  assert.equal(new Set(routes.map(r=>[r.a,r.b].sort().join('-'))).size,45);
+  assert.equal(routes.length,44);
+  assert.equal(new Set(routes.map(r=>[r.a,r.b].sort().join('-'))).size,44);
   for(const [origin,destination] of [['ATL','LAX'],['LAX','ATL'],['TPA','DEN'],['DEN','TPA'],['ATL','TPA']]){
     assert.equal(recommend({origin,destination,from:'2026-10-24',to:'2026-10-24'},routes,[],now).status,'ok');
   }

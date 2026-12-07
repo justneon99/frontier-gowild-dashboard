@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-07",
   "weekdays": "Monday first; representative Frontier schedule only. Seasonal routes with unknown weekdays are not offered as recommended dates; confirm exact date on Frontier.",
   "routes": [
     {
@@ -91,37 +91,6 @@
       ],
       "status": "active",
       "source": "https://www.flightsfrom.com/SFO-SAN"
-    },
-    {
-      "a": "SFO",
-      "b": "SLC",
-      "days": [
-        0,
-        1,
-        0,
-        1,
-        0,
-        1,
-        1
-      ],
-      "status": "seasonal",
-      "starts": "2026-11-21",
-      "source": "https://www.flightsfrom.com/SFO-SLC",
-      "reviewedAt": "2026-11-17",
-      "displayLabel": {
-        "zh": "Frontier 直飞 · 样本周二/四/六/日",
-        "en": "Frontier nonstop · sample Tue/Thu/Sat/Sun"
-      },
-      "scheduleNote": {
-        "zh": "此双向航线统一展示。FlightsFrom 的 2026-11-23 至 11-29 样本周列出双向 Frontier 直飞：周二、四、六、日。此前日期尚未核实；班期可能变动，请在 Frontier 核实具体出行日。",
-        "en": "One entry covers both directions. FlightsFrom lists Frontier nonstops in both directions on Tue/Thu/Sat/Sun during Nov 23–29, 2026. Earlier dates remain unverified. Schedules may change; confirm the exact travel date on Frontier."
-      },
-      "bookingSource": "https://flights.flyfrontier.com/en/flights-from-san-francisco-to-salt-lake-city",
-      "additionalSources": [
-        "https://www.flightsfrom.com/SLC-SFO",
-        "https://www.flightconnections.com/flights-from-sfo-to-slc"
-      ],
-      "sampleWindow": "Nov 23–29, 2026: F93394 SFO→SLC and F93393 SLC→SFO on Tue/Thu/Sat/Sun. Representative week only; confirm exact travel dates on Frontier."
     },
     {
       "a": "SLC",
@@ -322,18 +291,19 @@
       "a": "MCO",
       "b": "LGA",
       "days": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
       ],
-      "status": "seasonal",
+      "status": "active",
       "source": "https://www.flightsfrom.com/MCO-LGA",
-      "sampleWindow": "announced future service; weekdays unverified",
-      "starts": "2026-12-01"
+      "sampleWindow": "Dec 14–20, 2026: F92432 MCO→LGA daily; reverse direction may differ.",
+      "starts": "2026-12-01",
+      "reviewedAt": "2026-12-07"
     },
     {
       "a": "MCO",
@@ -378,19 +348,19 @@
       "a": "MCO",
       "b": "GUA",
       "days": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
       ],
-      "status": "seasonal",
+      "status": "active",
       "source": "https://www.flightsfrom.com/MCO-GUA",
-      "sampleWindow": "Dec 3, 2026 resumption per Orlando airport and two nonstop schedule sources; first week shows Thu/Sat/Sun, not a stable weekly pattern.",
+      "sampleWindow": "Dec 14–20, 2026: F9187 MCO→GUA Thu/Fri/Sat/Sun; reverse direction may differ.",
       "starts": "2026-12-03",
-      "reviewedAt": "2026-11-09",
+      "reviewedAt": "2026-12-07",
       "additionalSources": [
         "https://www.directflights.com/MCO-GUA",
         "https://www.flymco.com/new-resuming-service/"
@@ -417,19 +387,19 @@
       "a": "MCO",
       "b": "SAP",
       "days": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
       ],
-      "status": "seasonal",
+      "status": "active",
       "source": "https://www.directflights.com/MCO-SAP",
       "starts": "2026-12-02",
-      "reviewedAt": "2026-11-09",
-      "sampleWindow": "Schedule sources show Dec 2 and Dec 4 nonstop flights; Orlando airport lists Dec 17 resuming service. Conflicting start dates; verify specific date on Frontier.",
+      "reviewedAt": "2026-12-07",
+      "sampleWindow": "Dec 14–20, 2026: F9363 MCO→SAP Mon/Wed/Thu/Fri/Sat/Sun; holiday-week pattern may differ from other weeks and reverse direction.",
       "additionalSources": [
         "https://www.flightsfrom.com/MCO-SAP",
         "https://www.flymco.com/new-resuming-service/"
@@ -714,19 +684,20 @@
       "a": "ATL",
       "b": "GUA",
       "days": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
       ],
-      "status": "seasonal",
+      "status": "active",
       "starts": "2026-12-01",
       "source": "https://www.flightsfrom.com/ATL-GUA",
-      "reviewedAt": "2026-09-29",
-      "officialSource": "https://flights.flyfrontier.com/en/flights-from-atlanta"
+      "reviewedAt": "2026-12-07",
+      "officialSource": "https://flights.flyfrontier.com/en/flights-from-atlanta",
+      "sampleWindow": "Dec 14–20, 2026: F941 ATL→GUA Tue/Thu/Fri/Sat/Sun; reverse direction may differ."
     },
     {
       "a": "ATL",
